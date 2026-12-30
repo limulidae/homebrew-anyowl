@@ -1,6 +1,6 @@
 cask "anyowl" do
-  version "0.1.0"
-  sha256 "9bb77abbd3aa84840ca28fc1b93a4f8eb02e42b29b1e408d52c1d01dd7cc7235"
+  version "0.1.1"
+  sha256 "d0e56e90e614858db1ebb32e320c83e2f36cb3c73a2d76d97213a146c8f3b64d"
 
   url "https://github.com/limulidae/AnyOwl/releases/download/v#{version}/AnyOwl-Mac.zip"
   name "AnyOwl"
